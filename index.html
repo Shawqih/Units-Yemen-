@@ -3,12 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>حاسبة المساحات والتحويلات</title>
+    <title>丨丕爻亘丞 丕賱賲爻丕丨丕鬲 賵丕賱鬲丨賵賷賱丕鬲 丕賱卮丕賲賱丞</title>
+    <meta name="description" content="鬲胤亘賷賯 賲鬲賰丕賲賱 賱賱鬲丨賵賷賱 亘賷賳 噩賲賷毓 賵丨丿丕鬲 丕賱賲爻丕丨丞 丕賱毓丕賱賲賷丞">
+    <meta name="author" content="Eng.shawqi Hasan Al-Gaor">
     <style>
         :root {
             --bg: #0f1724;
             --card: #0b1220;
-            --text: #f0f4f8;
+            --text: #f0f4f8; /* 禺胤 兀賮鬲丨 賮賷 丕賱賵囟毓 丕賱賲馗賱賲 */
             --muted: #cbd5e1;
             --accent1: #7c3aed;
             --accent2: #06b6d4;
@@ -291,6 +293,29 @@
             margin-left: 10px;
         }
 
+        .tab-buttons {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+            overflow-x: auto;
+            padding-bottom: 5px;
+        }
+
+        .tab-btn {
+            padding: 10px 15px;
+            border-radius: 8px;
+            background: var(--card);
+            border: 1px solid var(--glass-border);
+            cursor: pointer;
+            white-space: nowrap;
+            transition: var(--transition);
+        }
+
+        .tab-btn.active {
+            background: var(--accent1);
+            color: white;
+        }
+
         .dua-section {
             background: var(--glass);
             border-radius: 10px;
@@ -326,6 +351,10 @@
                 gap: 15px;
                 text-align: center;
             }
+            
+            .tab-buttons {
+                flex-wrap: wrap;
+            }
         }
     </style>
 </head>
@@ -341,19 +370,19 @@
                         <line x1="7" y1="17" x2="17" y2="17"></line>
                     </svg>
                 </div>
-                <h1>حاسبة المساحات والتحويلات</h1>
+                <h1>丨丕爻亘丞 丕賱賲爻丕丨丕鬲 賵丕賱鬲丨賵賷賱丕鬲 丕賱卮丕賲賱丞</h1>
             </div>
             <div class="theme-toggle" id="themeToggle">
                 <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                 </svg>
-                <span>وضع ليلي</span>
+                <span>賵囟毓 賱賷賱賷</span>
             </div>
         </header>
 
         <div class="main-content">
             <div class="main-column">
-                <!-- محول الوحدات -->
+                <!-- 賲丨賵賱 丕賱賵丨丿丕鬲 -->
                 <div class="card">
                     <div class="card-header" id="converterHeader">
                         <div class="card-title">
@@ -362,7 +391,7 @@
                                 <line x1="7" y1="12" x2="17" y2="12"></line>
                                 <line x1="10" y1="18" x2="14" y2="18"></line>
                             </svg>
-                            محول الوحدات الشامل
+                            賲丨賵賱 丕賱賵丨丿丕鬲 丕賱卮丕賲賱
                         </div>
                         <svg class="icon chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <polyline points="6 9 12 15 18 9"></polyline>
@@ -370,17 +399,17 @@
                     </div>
                     <div class="card-content">
                         <div class="form-group">
-                            <label for="value">القيمة</label>
-                            <input type="number" id="value" placeholder="أدخل القيمة" value="280">
+                            <label for="value">丕賱賯賷賲丞</label>
+                            <input type="number" id="value" placeholder="兀丿禺賱 丕賱賯賷賲丞" value="280">
                         </div>
                         <div class="form-group">
                             <div style="display: flex; gap: 10px;">
                                 <div style="flex: 1;">
-                                    <label for="fromUnit">من</label>
+                                    <label for="fromUnit">賲賳</label>
                                     <select id="fromUnit"></select>
                                 </div>
                                 <div style="flex: 1;">
-                                    <label for="toUnit">إلى</label>
+                                    <label for="toUnit">廿賱賶</label>
                                     <select id="toUnit"></select>
                                 </div>
                             </div>
@@ -393,7 +422,7 @@
                                     <path d="M7 21l-4-4 4-4"></path>
                                     <path d="M3 17h14a5 5 0 0 0 5-5v0"></path>
                                 </svg>
-                                تحويل
+                                鬲丨賵賷賱
                             </button>
                             <button class="btn btn-secondary" id="swapBtn">
                                 <svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -402,22 +431,22 @@
                                     <path d="M7 21l-4-4 4-4"></path>
                                     <path d="M3 17h14a5 5 0 0 0 5-5v0"></path>
                                 </svg>
-                                تبديل
+                                鬲亘丿賷賱
                             </button>
                             <div class="unit-badge">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                     <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
                                 </svg>
-                                المتر المربع = 1 m²
+                                丕賱賲鬲乇 丕賱賲乇亘毓 = 1 m虏
                             </div>
                         </div>
                         <div class="result" id="conversionResult">
-                            <div style="text-align: center; color: var(--muted);">النتيجة ستظهر هنا</div>
+                            <div style="text-align: center; color: var(--muted);">丕賱賳鬲賷噩丞 爻鬲馗賴乇 賴賳丕</div>
                         </div>
                     </div>
                 </div>
 
-                <!-- حساب المساحات -->
+                <!-- 丨爻丕亘 丕賱賲爻丕丨丕鬲 -->
                 <div class="card">
                     <div class="card-header" id="shapesHeader">
                         <div class="card-title">
@@ -425,7 +454,7 @@
                                 <path d="M6 9l6-6 6 6"></path>
                                 <path d="M6 15l6 6 6-6"></path>
                             </svg>
-                            حساب مساحات الأشكال الهندسية
+                            丨爻丕亘 賲爻丕丨丕鬲 丕賱兀卮賰丕賱 丕賱賴賳丿爻賷丞
                         </div>
                         <svg class="icon chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <polyline points="6 9 12 15 18 9"></polyline>
@@ -437,32 +466,32 @@
                                 <svg class="shape-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                     <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
                                 </svg>
-                                <span>مربع</span>
+                                <span>賲乇亘毓</span>
                             </div>
                             <div class="shape-btn" data-shape="rectangle">
                                 <svg class="shape-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                     <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
                                 </svg>
-                                <span>مستطيل</span>
+                                <span>賲爻鬲胤賷賱</span>
                             </div>
                             <div class="shape-btn" data-shape="triangle">
                                 <svg class="shape-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                     <polygon points="12 2 22 20 2 20"></polygon>
                                 </svg>
-                                <span>مثلث</span>
+                                <span>賲孬賱孬</span>
                             </div>
                             <div class="shape-btn" data-shape="circle">
                                 <svg class="shape-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                     <circle cx="12" cy="12" r="10"></circle>
                                 </svg>
-                                <span>دائرة</span>
+                                <span>丿丕卅乇丞</span>
                             </div>
                         </div>
 
                         <div id="shapeInputs">
                             <div class="form-group">
-                                <label for="side">طول الضلع</label>
-                                <input type="number" id="side" placeholder="أدخل طول الضلع">
+                                <label for="side">胤賵賱 丕賱囟賱毓</label>
+                                <input type="number" id="side" placeholder="兀丿禺賱 胤賵賱 丕賱囟賱毓">
                             </div>
                         </div>
 
@@ -474,18 +503,18 @@
                                 <line x1="16" y1="17" x2="8" y2="17"></line>
                                 <polyline points="10 9 9 9 8 9"></polyline>
                             </svg>
-                            احسب المساحة
+                            丕丨爻亘 丕賱賲爻丕丨丞
                         </button>
 
                         <div class="result" id="areaResult">
-                            <div style="text-align: center; color: var(--muted);">النتيجة ستظهر هنا</div>
+                            <div style="text-align: center; color: var(--muted);">丕賱賳鬲賷噩丞 爻鬲馗賴乇 賴賳丕</div>
                         </div>
                     </div>
                 </div>
             </div>
 
             <div class="sidebar">
-                <!-- معلومات الوحدات -->
+                <!-- 賲毓賱賵賲丕鬲 丕賱賵丨丿丕鬲 -->
                 <div class="card">
                     <div class="card-header" id="unitsHeader">
                         <div class="card-title">
@@ -494,7 +523,7 @@
                                 <line x1="12" y1="16" x2="12" y2="12"></line>
                                 <line x1="12" y1="8" x2="12" y2="8"></line>
                             </svg>
-                            جميع الوحدات المدعومة
+                            噩賲賷毓 丕賱賵丨丿丕鬲 丕賱賲丿毓賵賲丞
                         </div>
                         <svg class="icon chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <polyline points="6 9 12 15 18 9"></polyline>
@@ -502,12 +531,12 @@
                     </div>
                     <div class="card-content">
                         <div id="unitsList">
-                            <!-- سيتم ملؤها بواسطة JavaScript -->
+                            <!-- 爻賷鬲賲 賲賱丐賴丕 亘賵丕爻胤丞 JavaScript -->
                         </div>
                     </div>
                 </div>
 
-                <!-- الأذكار -->
+                <!-- 丕賱兀匕賰丕乇 -->
                 <div class="card">
                     <div class="card-header" id="azkarHeader">
                         <div class="card-title">
@@ -515,7 +544,7 @@
                                 <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
                                 <circle cx="12" cy="7" r="4"></circle>
                             </svg>
-                            أذكار مختصرة
+                            兀匕賰丕乇 賲禺鬲氐乇丞
                         </div>
                         <svg class="icon chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <polyline points="6 9 12 15 18 9"></polyline>
@@ -523,21 +552,21 @@
                     </div>
                     <div class="card-content">
                         <div class="dua-section">
-                            <div class="dua-text">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ</div>
-                            <div class="dua-meaning">سبحان الله وبحمده</div>
+                            <div class="dua-text">爻購亘賿丨賻丕賳賻 丕賱賱賻賾賴賽 賵賻亘賽丨賻賲賿丿賽賴賽</div>
+                            <div class="dua-meaning">爻亘丨丕賳 丕賱賱賴 賵亘丨賲丿賴</div>
                         </div>
                         <div class="dua-section">
-                            <div class="dua-text">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</div>
-                            <div class="dua-meaning">ربنا آتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار</div>
+                            <div class="dua-text">乇賻亘賻賾賳賻丕 丌鬲賽賳賻丕 賮賽賷 丕賱丿購賾賳賿賷賻丕 丨賻爻賻賳賻丞賸 賵賻賮賽賷 丕賱賿丌禺賽乇賻丞賽 丨賻爻賻賳賻丞賸 賵賻賯賽賳賻丕 毓賻匕賻丕亘賻 丕賱賳賻賾丕乇賽</div>
+                            <div class="dua-meaning">乇亘賳丕 丌鬲賳丕 賮賷 丕賱丿賳賷丕 丨爻賳丞 賵賮賷 丕賱丌禺乇丞 丨爻賳丞 賵賯賳丕 毓匕丕亘 丕賱賳丕乇</div>
                         </div>
                         <div class="dua-section">
-                            <div class="dua-text">حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّלْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ</div>
-                            <div class="dua-meaning">حسبي الله لا إله إلا هو عليه توكلت وهو رب العرش العظيم</div>
+                            <div class="dua-text">丨賻爻賿亘賽賷賻 丕賱賱賻賾賴購 賱賻丕 廿賽賱賻侔賴賻 廿賽賱賻賾丕 賴購賵賻 蹡 毓賻賱賻賷賿賴賽 鬲賻賵賻賰賻賾賱賿鬲購 蹡 賵賻賴購賵賻 乇賻亘購賾 丕賱賿毓賻乇賿卮賽 丕賱賿毓賻馗賽賷賲賽</div>
+                            <div class="dua-meaning">丨爻亘賷 丕賱賱賴 賱丕 廿賱賴 廿賱丕 賴賵 毓賱賷賴 鬲賵賰賱鬲 賵賴賵 乇亘 丕賱毓乇卮 丕賱毓馗賷賲</div>
                         </div>
                     </div>
                 </div>
 
-                <!-- معلومات المطور -->
+                <!-- 賲毓賱賵賲丕鬲 丕賱賲胤賵乇 -->
                 <div class="card">
                     <div class="card-header" id="developerHeader">
                         <div class="card-title">
@@ -545,7 +574,7 @@
                                 <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
                                 <circle cx="12" cy="7" r="4"></circle>
                             </svg>
-                            معلومات المطور
+                            賲毓賱賵賲丕鬲 丕賱賲胤賵乇
                         </div>
                         <svg class="icon chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <polyline points="6 9 12 15 18 9"></polyline>
@@ -553,9 +582,9 @@
                     </div>
                     <div class="card-content">
                         <div style="text-align: center; padding: 10px;">
-                            <div style="font-weight: bold; margin-bottom: 10px;">تم التطوير بواسطة</div>
+                            <div style="font-weight: bold; margin-bottom: 10px;">鬲賲 丕賱鬲胤賵賷乇 亘賵丕爻胤丞</div>
                             <div style="color: var(--accent1); font-size: 18px; margin-bottom: 15px;">Eng.shawqi Hasan Al-Gaor</div>
-                            <div style="color: var(--muted); font-size: 14px;">حاسبة متكاملة للتحويل بين وحدات المساحة المختلفة</div>
+                            <div style="color: var(--muted); font-size: 14px;">丨丕爻亘丞 賲鬲賰丕賲賱丞 賱賱鬲丨賵賷賱 亘賷賳 賵丨丿丕鬲 丕賱賲爻丕丨丞 丕賱賲禺鬲賱賮丞</div>
                         </div>
                     </div>
                 </div>
@@ -563,54 +592,54 @@
         </div>
 
         <footer>
-            © 2023 حاسبة المساحات والتحويلات | تم التطوير بواسطة Eng.shawqi Hasan Al-Gaor
+            漏 2023 丨丕爻亘丞 丕賱賲爻丕丨丕鬲 賵丕賱鬲丨賵賷賱丕鬲 丕賱卮丕賲賱丞 | 鬲賲 丕賱鬲胤賵賷乇 亘賵丕爻胤丞 Eng.shawqi Hasan Al-Gaor
         </footer>
     </div>
 
-    <div class="notification" id="notification">تم النسخ إلى الحافظة</div>
+    <div class="notification" id="notification">鬲賲 丕賱賳爻禺 廿賱賶 丕賱丨丕賮馗丞</div>
 
     <script>
-        // وحدات القياس الشاملة (جميعها مرتبطة بالمتر المربع)
+        // 賵丨丿丕鬲 丕賱賯賷丕爻 丕賱卮丕賲賱丞 (噩賲賷毓賴丕 賲乇鬲亘胤丞 亘丕賱賲鬲乇 丕賱賲乇亘毓)
         const units = {
-            // النظام المتري
-            "متر مربع (m²)": 1.0,
-            "كيلومتر مربع (km²)": 1000000,
-            "هكتار (ha)": 10000,
-            "ديسيمتر مربع (dm²)": 0.01,
-            "سنتيمتر مربع (cm²)": 0.0001,
-            "مليمتر مربع (mm²)": 0.000001,
+            // 丕賱賳馗丕賲 丕賱賲鬲乇賷
+            "賲鬲乇 賲乇亘毓 (m虏)": 1.0,
+            "賰賷賱賵賲鬲乇 賲乇亘毓 (km虏)": 1000000,
+            "賴賰鬲丕乇 (ha)": 10000,
+            "丿賷爻賷賲鬲乇 賲乇亘毓 (dm虏)": 0.01,
+            "爻賳鬲賷賲鬲乇 賲乇亘毓 (cm虏)": 0.0001,
+            "賲賱賷賲鬲乇 賲乇亘毓 (mm虏)": 0.000001,
             
-            // النظام الإمبراطوري
-            "ميل مربع (mi²)": 2589988.11,
-            "فدان (acre)": 4046.86,
-            "ياردة مربعة (yd²)": 0.836127,
-            "قدم مربع (ft²)": 0.092903,
-            "بوصة مربعة (in²)": 0.00064516,
+            // 丕賱賳馗丕賲 丕賱廿賲亘乇丕胤賵乇賷
+            "賲賷賱 賲乇亘毓 (mi虏)": 2589988.11,
+            "賮丿丕賳 (acre)": 4046.86,
+            "賷丕乇丿丞 賲乇亘毓丞 (yd虏)": 0.836127,
+            "賯丿賲 賲乇亘毓 (ft虏)": 0.092903,
+            "亘賵氐丞 賲乇亘毓丞 (in虏)": 0.00064516,
             
-            // الوحدات اليمنية
-            "اللبنة الصنعاني": 44.44,
-            "اللبنة الذماري": 114.49,
-            "اللبنة العمراني": 64.0,
-            "اللبنة المحويتي": 64.0,
-            "القصبة التعزي (العشاري)": 20.25,
-            "القصبة التعزي (الهدوي)": 29.16,
-            "القصبة الإبي": 56.0,
+            // 丕賱賵丨丿丕鬲 丕賱賷賲賳賷丞
+            "丕賱賱亘賳丞 丕賱氐賳毓丕賳賷": 44.44,
+            "丕賱賱亘賳丞 丕賱匕賲丕乇賷": 114.49,
+            "丕賱賱亘賳丞 丕賱毓賲乇丕賳賷": 64.0,
+            "丕賱賱亘賳丞 丕賱賲丨賵賷鬲賷": 64.0,
+            "丕賱賯氐亘丞 丕賱鬲毓夭賷 (丕賱毓卮丕乇賷)": 20.25,
+            "丕賱賯氐亘丞 丕賱鬲毓夭賷 (丕賱賴丿賵賷)": 29.16,
+            "丕賱賯氐亘丞 丕賱廿亘賷": 56.0,
             
-            // وحدات عربية
-            "قصبة عربية": 22.5,
-            "قيراط مصري": 175.0,
-            "فدان عثماني": 4000.0,
-            "دنم فلسطيني": 1000.0,
-            "جريب عراقي": 2500.0,
+            // 賵丨丿丕鬲 毓乇亘賷丞
+            "賯氐亘丞 毓乇亘賷丞": 22.5,
+            "賯賷乇丕胤 賲氐乇賷": 175.0,
+            "賮丿丕賳 毓孬賲丕賳賷": 4000.0,
+            "丿賳賲 賮賱爻胤賷賳賷": 1000.0,
+            "噩乇賷亘 毓乇丕賯賷": 2500.0,
             
-            // وحدات تاريخية
-            "أكر روماني": 1260.0,
-            "هكتار يوناني": 10000.0,
-            "مورغ برусي": 2553.0,
-            "أكر اسكتلندي": 4850.0
+            // 賵丨丿丕鬲 鬲丕乇賷禺賷丞
+            "兀賰乇 乇賵賲丕賳賷": 1260.0,
+            "賴賰鬲丕乇 賷賵賳丕賳賷": 10000.0,
+            "賲賵乇睾 亘乇賵爻賷": 2553.0,
+            "兀賰乇 丕爻賰鬲賱賳丿賷": 4850.0
         };
 
-        // عناصر DOM
+        // 毓賳丕氐乇 DOM
         const themeToggle = document.getElementById('themeToggle');
         const fromUnitSelect = document.getElementById('fromUnit');
         const toUnitSelect = document.getElementById('toUnit');
@@ -624,17 +653,17 @@
         const shapeInputs = document.getElementById('shapeInputs');
         const notification = document.getElementById('notification');
         
-        // تهيئة التطبيق
+        // 鬲賴賷卅丞 丕賱鬲胤亘賷賯
         function initializeApp() {
             initializeUnits();
             setupEventListeners();
             populateUnitsList();
-            convertUnits(); // تحويل تلقائي عند التحميل
+            convertUnits(); // 鬲丨賵賷賱 鬲賱賯丕卅賷 毓賳丿 丕賱鬲丨賲賷賱
         }
         
-        // تهيئة الوحدات في القوائم المنسدلة
+        // 鬲賴賷卅丞 丕賱賵丨丿丕鬲 賮賷 丕賱賯賵丕卅賲 丕賱賲賳爻丿賱丞
         function initializeUnits() {
-            // إضافة جميع الوحدات إلى القوائم المنسدلة
+            // 廿囟丕賮丞 噩賲賷毓 丕賱賵丨丿丕鬲 廿賱賶 丕賱賯賵丕卅賲 丕賱賲賳爻丿賱丞
             for (const unit in units) {
                 const option1 = document.createElement('option');
                 option1.value = unit;
@@ -647,31 +676,31 @@
                 toUnitSelect.appendChild(option2);
             }
             
-            // تعيين القيم الافتراضية (متر مربع إلى قصبة إبي)
-            fromUnitSelect.value = "متر مربع (m²)";
-            toUnitSelect.value = "القصبة الإبي";
+            // 鬲毓賷賷賳 丕賱賯賷賲 丕賱丕賮鬲乇丕囟賷丞 (賲鬲乇 賲乇亘毓 廿賱賶 賯氐亘丞 廿亘賷)
+            fromUnitSelect.value = "賲鬲乇 賲乇亘毓 (m虏)";
+            toUnitSelect.value = "丕賱賯氐亘丞 丕賱廿亘賷";
         }
         
-        // إعداد مستمعي الأحداث
+        // 廿毓丿丕丿 賲爻鬲賲毓賷 丕賱兀丨丿丕孬
         function setupEventListeners() {
             themeToggle.addEventListener('click', toggleTheme);
             convertBtn.addEventListener('click', convertUnits);
             swapBtn.addEventListener('click', swapUnits);
             calculateAreaBtn.addEventListener('click', calculateArea);
             
-            // دعم اختصار Enter في حقل القيمة
+            // 丿毓賲 丕禺鬲氐丕乇 Enter 賮賷 丨賯賱 丕賱賯賷賲丞
             document.getElementById('value').addEventListener('keypress', (e) => {
                 if (e.key === 'Enter') convertUnits();
             });
             
-            // جعل الأقسام قابلة للطي
+            // 噩毓賱 丕賱兀賯爻丕賲 賯丕亘賱丞 賱賱胤賷
             document.querySelectorAll('.card-header').forEach(header => {
                 header.addEventListener('click', () => {
                     header.parentElement.classList.toggle('collapsed');
                 });
             });
             
-            // إدارة أشكال الأشكال الهندسية
+            // 廿丿丕乇丞 兀卮賰丕賱 丕賱兀卮賰丕賱 丕賱賴賳丿爻賷丞
             document.querySelectorAll('.shape-btn').forEach(button => {
                 button.addEventListener('click', () => {
                     document.querySelectorAll('.shape-btn').forEach(btn => btn.classList.remove('active'));
@@ -680,29 +709,29 @@
                 });
             });
 
-            // تحديث التحويل عند تغيير الوحدات
+            // 鬲丨丿賷孬 丕賱鬲丨賵賷賱 毓賳丿 鬲睾賷賷乇 丕賱賵丨丿丕鬲
             fromUnitSelect.addEventListener('change', convertUnits);
             toUnitSelect.addEventListener('change', convertUnits);
         }
         
-        // تبديل الوضع النهاري/الليلي
+        // 鬲亘丿賷賱 丕賱賵囟毓 丕賱賳賴丕乇賷/丕賱賱賷賱賷
         function toggleTheme() {
             document.body.classList.toggle('light-mode');
             if (document.body.classList.contains('light-mode')) {
-                themeToggle.querySelector('span').textContent = 'وضع نهاري';
+                themeToggle.querySelector('span').textContent = '賵囟毓 賳賴丕乇賷';
             } else {
-                themeToggle.querySelector('span').textContent = 'وضع ليلي';
+                themeToggle.querySelector('span').textContent = '賵囟毓 賱賷賱賷';
             }
         }
         
-        // تحويل الوحدات
+        // 鬲丨賵賷賱 丕賱賵丨丿丕鬲
         function convertUnits() {
             const value = parseFloat(document.getElementById('value').value);
             const fromUnit = fromUnitSelect.value;
             const toUnit = toUnitSelect.value;
             
             if (isNaN(value)) {
-                conversionResult.innerHTML = '<div style="color: var(--error);">يرجى إدخال قيمة صحيحة</div>';
+                conversionResult.innerHTML = '<div style="color: var(--error);">賷乇噩賶 廿丿禺丕賱 賯賷賲丞 氐丨賷丨丞</div>';
                 return;
             }
             
@@ -716,7 +745,7 @@
             `;
         }
         
-        // تبديل الوحدات
+        // 鬲亘丿賷賱 丕賱賵丨丿丕鬲
         function swapUnits() {
             const temp = fromUnitSelect.value;
             fromUnitSelect.value = toUnitSelect.value;
@@ -724,7 +753,7 @@
             convertUnits();
         }
         
-        // تحديث حقول الإدخال حسب الشكل المحدد
+        // 鬲丨丿賷孬 丨賯賵賱 丕賱廿丿禺丕賱 丨爻亘 丕賱卮賰賱 丕賱賲丨丿丿
         function updateShapeInputs(shape) {
             let inputsHTML = '';
             
@@ -732,40 +761,40 @@
                 case 'square':
                     inputsHTML = `
                         <div class="form-group">
-                            <label for="side">طول الضلع</label>
-                            <input type="number" id="side" placeholder="أدخل طول الضلع">
+                            <label for="side">胤賵賱 丕賱囟賱毓</label>
+                            <input type="number" id="side" placeholder="兀丿禺賱 胤賵賱 丕賱囟賱毓">
                         </div>
                     `;
                     break;
                 case 'rectangle':
                     inputsHTML = `
                         <div class="form-group">
-                            <label for="length">الطول</label>
-                            <input type="number" id="length" placeholder="أدخل الطول">
+                            <label for="length">丕賱胤賵賱</label>
+                            <input type="number" id="length" placeholder="兀丿禺賱 丕賱胤賵賱">
                         </div>
                         <div class="form-group">
-                            <label for="width">العرض</label>
-                            <input type="number" id="width" placeholder="أدخل العرض">
+                            <label for="width">丕賱毓乇囟</label>
+                            <input type="number" id="width" placeholder="兀丿禺賱 丕賱毓乇囟">
                         </div>
                     `;
                     break;
                 case 'triangle':
                     inputsHTML = `
                         <div class="form-group">
-                            <label for="base">القاعدة</label>
-                            <input type="number" id="base" placeholder="أدخل طول القاعدة">
+                            <label for="base">丕賱賯丕毓丿丞</label>
+                            <input type="number" id="base" placeholder="兀丿禺賱 胤賵賱 丕賱賯丕毓丿丞">
                         </div>
                         <div class="form-group">
-                            <label for="height">الارتفاع</label>
-                            <input type="number" id="height" placeholder="أدخل الارتفاع">
+                            <label for="height">丕賱丕乇鬲賮丕毓</label>
+                            <input type="number" id="height" placeholder="兀丿禺賱 丕賱丕乇鬲賮丕毓">
                         </div>
                     `;
                     break;
                 case 'circle':
                     inputsHTML = `
                         <div class="form-group">
-                            <label for="radius">نصف القطر</label>
-                            <input type="number" id="radius" placeholder="أدخل نصف القطر">
+                            <label for="radius">賳氐賮 丕賱賯胤乇</label>
+                            <input type="number" id="radius" placeholder="兀丿禺賱 賳氐賮 丕賱賯胤乇">
                         </div>
                     `;
                     break;
@@ -774,7 +803,7 @@
             shapeInputs.innerHTML = inputsHTML;
         }
         
-        // حساب مساحة الشكل
+        // 丨爻丕亘 賲爻丕丨丞 丕賱卮賰賱
         function calculateArea() {
             const activeShape = document.querySelector('.shape-btn.active').dataset.shape;
             let area = 0;
@@ -784,30 +813,30 @@
             try {
                 switch(activeShape) {
                     case 'square':
-                        const side = getInputValue('side', 'طول الضلع');
+                        const side = getInputValue('side', '胤賵賱 丕賱囟賱毓');
                         area = side * side;
-                        formula = `مربع = الضلع × الضلع = ${side} × ${side}`;
-                        resultText = `${area.toFixed(4)} متر مربع`;
+                        formula = `賲乇亘毓 = 丕賱囟賱毓 脳 丕賱囟賱毓 = ${side} 脳 ${side}`;
+                        resultText = `${area.toFixed(4)} 賲鬲乇 賲乇亘毓`;
                         break;
                     case 'rectangle':
-                        const length = getInputValue('length', 'الطول');
-                        const width = getInputValue('width', 'العرض');
+                        const length = getInputValue('length', '丕賱胤賵賱');
+                        const width = getInputValue('width', '丕賱毓乇囟');
                         area = length * width;
-                        formula = `مستطيل = الطول × العرض = ${length} × ${width}`;
-                        resultText = `${area.toFixed(4)} متر مربع`;
+                        formula = `賲爻鬲胤賷賱 = 丕賱胤賵賱 脳 丕賱毓乇囟 = ${length} 脳 ${width}`;
+                        resultText = `${area.toFixed(4)} 賲鬲乇 賲乇亘毓`;
                         break;
                     case 'triangle':
-                        const base = getInputValue('base', 'القاعدة');
-                        const height = getInputValue('height', 'الارتفاع');
+                        const base = getInputValue('base', '丕賱賯丕毓丿丞');
+                        const height = getInputValue('height', '丕賱丕乇鬲賮丕毓');
                         area = 0.5 * base * height;
-                        formula = `مثلث = ½ × القاعدة × الارتفاع = ½ × ${base} × ${height}`;
-                        resultText = `${area.toFixed(4)} متر مربع`;
+                        formula = `賲孬賱孬 = 陆 脳 丕賱賯丕毓丿丞 脳 丕賱丕乇鬲賮丕毓 = 陆 脳 ${base} 脳 ${height}`;
+                        resultText = `${area.toFixed(4)} 賲鬲乇 賲乇亘毓`;
                         break;
                     case 'circle':
-                        const radius = getInputValue('radius', 'نصف القطر');
+                        const radius = getInputValue('radius', '賳氐賮 丕賱賯胤乇');
                         area = Math.PI * radius * radius;
-                        formula = `دائرة = π × نصف القطر² = 3.1416 × ${radius}²`;
-                        resultText = `${area.toFixed(4)} متر مربع`;
+                        formula = `丿丕卅乇丞 = 蟺 脳 賳氐賮 丕賱賯胤乇虏 = 3.1416 脳 ${radius}虏`;
+                        resultText = `${area.toFixed(4)} 賲鬲乇 賲乇亘毓`;
                         break;
                 }
                 
@@ -822,30 +851,30 @@
             }
         }
         
-        // الحصول على قيمة الإدخال مع التحقق
+        // 丕賱丨氐賵賱 毓賱賶 賯賷賲丞 丕賱廿丿禺丕賱 賲毓 丕賱鬲丨賯賯
         function getInputValue(id, fieldName) {
             const value = parseFloat(document.getElementById(id).value);
             if (isNaN(value) || value <= 0) {
-                throw new Error(`يرجى إدخال قيمة صحيحة لـ ${fieldName}`);
+                throw new Error(`賷乇噩賶 廿丿禺丕賱 賯賷賲丞 氐丨賷丨丞 賱賭 ${fieldName}`);
             }
             return value;
         }
         
-        // ملء قائمة الوحدات
+        // 賲賱亍 賯丕卅賲丞 丕賱賵丨丿丕鬲
         function populateUnitsList() {
             let unitsHTML = '';
             for (const unit in units) {
                 unitsHTML += `
                     <div style="padding: 10px; border-bottom: 1px solid var(--glass-border);">
                         <div style="font-weight: bold;">${unit}</div>
-                        <div style="color: var(--muted); font-size: 14px;">${units[unit]} متر مربع</div>
+                        <div style="color: var(--muted); font-size: 14px;">${units[unit]} 賲鬲乇 賲乇亘毓</div>
                     </div>
                 `;
             }
             unitsList.innerHTML = unitsHTML;
         }
         
-        // إظهار الإشعار
+        // 廿馗賴丕乇 丕賱廿卮毓丕乇
         function showNotification(message) {
             notification.textContent = message;
             notification.classList.add('show');
@@ -854,8 +883,8 @@
             }, 3000);
         }
         
-        // تهيئة التطبيق
+        // 鬲賴賷卅丞 丕賱鬲胤亘賷賯
         initializeApp();
     </script>
 </body>
-</html>
+    </html>
